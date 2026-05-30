@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311429330534",
+    "project_id": "dbcrudheladeria",
+    "storage_bucket": "dbcrudheladeria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311429330534:android:7533fb50ebb038672a5fa7",
+        "android_client_info": {
+          "package_name": "com.example.crudheladeria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIR2Mp1Ky1XyZ9APOXWSqATeytPWNR0ss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
